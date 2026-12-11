@@ -4,7 +4,7 @@ Base file: the newest .docx in `Cover Letters 2027\` (run `scripts/latest-source
 
 | # | Paragraph | Rules |
 |---|---|---|
-| 0 | Header | Name, phone, SMU email, **today's date** (e.g. 24 September 2026). "Dear Hiring Manager," unless a named contact is known. |
+| 0 | Header | Name, phone, **benedicttohzhengliang@gmail.com** (never the SMU email, since Dec 2026), **the date of the day he asks** (always update it from the base file) (e.g. 24 September 2026). "Dear Hiring Manager," unless a named contact is known. |
 | 1 | Opening | Who you are (final-year SMU Finance, graduating Dec 2026) → the exact programme/role name from the JD → **the firm hook** (from dossier section 6). It must name something specific to this firm: a strategy, fund, deal or person. "Leading global bank" alone fails. |
 | 2 | Partners Group | **Past tense** (the internship ended Jul 2026). Choose Kafka and/or Mosaic bullets by JD match (`experience-log.md` tags). One concrete result, e.g. "the sponsor assessment helped secure IC approval to the next stage". |
 | 3 | Pantheon | ALLIF: fund cash flow model + FX stress test for buy-side and fund roles. GP benchmarking + ESG scorecards for LP or fund-of-funds roles. |
